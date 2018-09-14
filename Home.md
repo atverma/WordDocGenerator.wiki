@@ -1,12 +1,14 @@
 Welcome to the WordDocGenerator wiki!
 
-Template -> Document generation
+# Template -> Document generation
 
-![Template -> Document generation](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/01/37/36/metablogapi/2313.3_4403E92E.png)
+![Template -> Document generation](https://github.com/atverma/WordDocGenerator/blob/master/Documents/Word%202010%20Template%20%E2%80%93%3E%20Generate%20Document.png)
 
-![Template -> Document generation -> Document Refresh](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/01/37/36/metablogapi/1212.1_thumb_1B24E5F3.png)
+# Template -> Document generation -> Document Refresh
+![Template -> Document generation -> Document Refresh](https://github.com/atverma/WordDocGenerator/blob/master/Documents/Word%202010%20Template%20%E2%80%93%3E%20Generated%20Document%20%E2%80%93%3E%20Refreshed%20Document.png)
 
-![Document Refresh from within Word](https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/01/37/36/metablogapi/6082.2_thumb_3E813EBE.png)
+# Document Refresh from within Word
+![Document Refresh from within Word](https://github.com/atverma/WordDocGenerator/blob/master/Documents/Document%20refresh%20from%20within%20Word%20%E2%80%93%3E%20Refreshed%20Document-.png)
 
 
 
